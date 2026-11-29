@@ -44,7 +44,7 @@ window.CONTENT = {
       "achTitle": "الإنجازات والمشاركات",
       "achRank": "8",
       "achRankL": "من 250+ مشارك",
-      "ach1meta": "معسكر صناع المستقبل · جامعة حفر الباطن · 2025",
+      "ach1meta": "معسكر صناع المستقبل · جامعة حفر الباطن · 2026",
       "ach1title": "ضمن العشرة الأوائل في معسكر صناع المستقبل",
       "ach1desc": "حققت المركز الثامن من بين أكثر من 250 مشاركًا، بمشروع «وصل» للمساعدة البصرية الذي طوّرته بمفردي",
       "certsTitle": "الشهادات والتدريب",
@@ -150,7 +150,7 @@ window.CONTENT = {
       "achTitle": "Achievements",
       "achRank": "8",
       "achRankL": "of 250+ participants",
-      "ach1meta": "Future Makers Camp · University of Hafr Al-Batin · 2025",
+      "ach1meta": "Future Makers Camp · University of Hafr Al-Batin · 2026",
       "ach1title": "Top 10 at the Future Makers Camp",
       "ach1desc": "Ranked 8th out of more than 250 participants with Wasl, the visual assistance app I built on my own",
       "certsTitle": "Certificates & training",
@@ -949,12 +949,6 @@ window.CONTENT = {
         "year": "2025",
         "items": [
           {
-            "when": "فبراير – أبريل 2025",
-            "title": "مشروع التقنية المساعدة الذكية (وصل)",
-            "org": "معسكر صناع المستقبل، جامعة حفر الباطن",
-            "desc": "طوّرت تطبيق وصل بمفردي: تطبيق Flutter يدمج YOLO و ML Kit للتعرف الفوري على الأجسام لمساعدة ذوي الإعاقة البصرية، وحقق المركز الثامن من بين أكثر من 250 مشاركًا"
-          },
-          {
             "when": "2025",
             "title": "بكالوريوس علوم الحاسب والهندسة",
             "org": "جامعة حفر الباطن",
@@ -965,6 +959,12 @@ window.CONTENT = {
       {
         "year": "2026",
         "items": [
+          {
+            "when": "فبراير – مايو 2026",
+            "title": "مشروع التقنية المساعدة الذكية (وصل)",
+            "org": "معسكر صناع المستقبل، جامعة حفر الباطن",
+            "desc": "طوّرت تطبيق وصل بمفردي: تطبيق Flutter يدمج YOLO و ML Kit للتعرف الفوري على الأجسام لمساعدة ذوي الإعاقة البصرية، وحقق المركز الثامن من بين أكثر من 250 مشاركًا"
+          },
           {
             "when": "منذ 2026 — الآن",
             "title": "تدريب تمهير — مهندسة حاسب آلي",
@@ -996,12 +996,6 @@ window.CONTENT = {
         "year": "2025",
         "items": [
           {
-            "when": "Feb – Apr 2025",
-            "title": "Smart Assistive Technology Project (Wasl)",
-            "org": "Future Makers Camp, University of Hafr Al-Batin",
-            "desc": "Built Wasl on my own: a Flutter app integrating YOLO and ML Kit for instant object recognition to support people with visual impairments. Ranked 8th out of 250+ participants"
-          },
-          {
             "when": "2025",
             "title": "B.Sc. in Computer Science & Engineering",
             "org": "University of Hafr Al-Batin",
@@ -1012,6 +1006,12 @@ window.CONTENT = {
       {
         "year": "2026",
         "items": [
+          {
+            "when": "Feb – May 2026",
+            "title": "Smart Assistive Technology Project (Wasl)",
+            "org": "Future Makers Camp, University of Hafr Al-Batin",
+            "desc": "Built Wasl on my own: a Flutter app integrating YOLO and ML Kit for instant object recognition to support people with visual impairments. Ranked 8th out of 250+ participants"
+          },
           {
             "when": "2026 — Present",
             "title": "Tamheer Trainee — Computer Engineer",
