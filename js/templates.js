@@ -11,6 +11,7 @@
     sun: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>',
     moon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>',
     menu: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>',
+    ext: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg>',
     info: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16h.01"></path></svg>'
   };
   const navIds = ['about', 'projects', 'skills', 'journey', 'achievements', 'contact'];
@@ -174,7 +175,7 @@ ${cards}
   }
 
   function contact(C, t, s) {
-    const cards = C.contacts.map((c, i) => `<a href="${c.href}" class="contact-card" target="${c.href.startsWith('http') ? '_blank' : '_self'}" rel="noopener"><span class="top"><span class="ic">${esc(c.icon)}</span><span aria-hidden="true" style="font-size:22px;color:#D6B98C">↗</span></span><span style="display:flex;flex-direction:column;gap:6px;margin-top:auto"><span class="lb">${esc(t.contacts[i])}</span><span class="vl">${esc(c.value)}</span></span></a>`).join('');
+    const cards = C.contacts.map((c, i) => `<a href="${c.href}" class="contact-card" target="${c.href.startsWith('http') ? '_blank' : '_self'}" rel="noopener"><span class="top"><span class="ic">${esc(c.icon)}</span><span class="ext">${ico.ext}</span></span><span style="display:flex;flex-direction:column;gap:6px;margin-top:auto"><span class="lb">${esc(t.contacts[i])}</span><span class="vl">${esc(c.value)}</span></span></a>`).join('');
     return `<section id="contact" class="contact" aria-labelledby="contact-h">
 ${outline(900, 'contact-mark', '#D6B98C', '.12')}
 <div class="contact-in">
